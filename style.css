@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1d1d1f;
+  background: #fff;
+}
+main { max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h1 { font-size: 1.4rem; margin: 0 0 .3rem; }
+.sous-titre { color: #6e6e73; margin: 0 0 1rem; font-size: .9rem; }
+
+.controles { display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-end; margin: 1.5rem 0; }
+#slider { width: 280px; }
+select { font: inherit; padding: .2rem .4rem; }
+
+#carte svg { width: 100%; height: auto; display: block; }
+#carte path { stroke: #fff; stroke-width: .6; cursor: pointer; }
+#carte path:hover { stroke: #1d1d1f; stroke-width: 1.5; }
+
+#legende { margin-top: .5rem; font-size: .8rem; color: #6e6e73; }
+#message { color: #b3261e; }
+
+#tooltip {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  background: #fff;
+  border: 1px solid #d2d2d7;
+  border-radius: 6px;
+  padding: .4rem .6rem;
+  font-size: .85rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+}

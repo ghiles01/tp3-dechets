@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TP3 – Tonnages des déchèteries par département</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+  <main>
+    <h1>Déchets collectés en déchèterie par département (2009–2021)</h1>
+    <p class="sous-titre">Source : ADEME, base SINOE. Tonnage annuel en tonnes. Binôme : Ghiles HACID, Youcef HOUACHE.</p>
+
+    <div class="controles">
+      <label for="type">Type de déchet :
+        <select id="type"></select>
+      </label>
+      <label for="slider">Année : <span id="annee-label">2009</span><br>
+        <input id="slider" type="range" value="0" min="0" max="6" step="1">
+      </label>
+    </div>
+
+    <div id="carte"></div>
+    <div id="legende"></div>
+    <p id="message"></p>
+  </main>
+  <div id="tooltip"></div>
+  <script src="script.js"></script>
+</body>
+</html>
